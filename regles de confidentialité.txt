@@ -1,0 +1,64 @@
+# Politique de Confidentialité — Sign Charlie BETA, rédigé par claude (déso jss pas juriste)
+
+*Dernière mise à jour : juin 2026*
+
+---
+
+## 1. Aucune collecte de données personnelles
+
+Sign Charlie ne collecte, ne stocke et ne transmet aucune donnée personnelle identifiable. Pour l'instant, L'application ne requiert aucun compte, aucune inscription et aucune adresse e-mail.
+
+---
+
+## 2. Caméra et reconnaissance gestuelle
+
+Sign Charlie utilise la caméra de votre appareil uniquement pour analyser vos gestes en temps réel. Cette analyse est effectuée **entièrement sur l'appareil** (on-device) grâce à un modèle de reconnaissance intégré. À aucun moment :
+
+- des images ou vidéos ne sont capturées ou enregistrées,
+- des données visuelles ne sont transmises à nos serveurs ou à des tiers,
+- des flux vidéo ne quittent votre appareil.
+
+Le flux de la caméra est traité en mémoire vive uniquement, puis immédiatement supprimé.
+
+---
+
+## 3. Données de progression (stockage local)
+
+Votre progression — leçons complétées, score XP, série de jours (streak) — est sauvegardée **localement sur votre appareil** via le stockage interne de l'application. Ces données ne sont pas synchronisées avec un serveur et ne nous sont pas accessibles.
+
+---
+
+## 4. Publicités (Google Mobile Ads)
+
+Sign Charlie intègre Google Mobile Ads pour afficher des publicités. Google peut collecter certaines données à des fins publicitaires (identifiant publicitaire de l'appareil, données d'utilisation agrégées) conformément à sa propre politique de confidentialité, accessible ici : [https://policies.google.com/privacy](https://policies.google.com/privacy).
+
+Sign Charlie ne transmet à Google aucune donnée personnelle vous concernant directement.
+
+---
+
+## 5. Permissions demandées
+
+| Permission | Raison |
+|---|---|
+| Caméra | Analyse gestuelle en temps réel, traitement on-device uniquement |
+
+Aucune autre permission (microphone, localisation, contacts, photos, etc.) n't est demandée.
+
+---
+
+## 6. Enfants
+
+Sign Charlie ne collecte aucune donnée, y compris auprès des enfants de moins de 13 ans. L'application est compatible avec les exigences de la loi COPPA (États-Unis) et du RGPD (Union européenne) en matière de protection des mineurs.
+
+---
+
+## 7. Modifications de cette politique
+
+En cas de modification substantielle de cette politique, la date de mise à jour sera actualisée en haut de cette page. Nous vous encourageons à la consulter périodiquement.
+
+---
+
+## 8. Contact
+
+Pour toute question relative à la confidentialité :
+**signcharlielsf.app@gmail.com**
